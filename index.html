@@ -5,7 +5,7 @@
   <style>
     body {
       font-family: "Book Antiqua", serif;
-      background-color: #686868;
+      margin: 0;
     }
 
     h1 {
@@ -13,23 +13,62 @@
       font-weight: bold;
     }
 
+    .hero {
+      background-color: #7d916e;
+      padding: 2rem 0;
+    }
+
+    .text-column {
+      width: 50vw;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+
+    .hero h1 {
+      margin: 0;
+    }
+
+    .hero h1:first-child {
+      margin-left: 4.5rem;
+    }
+
+    .hero h1:last-child {
+      margin-right: 4.5rem;
+      text-align: right;
+    }
+
+    @media (max-width: 700px) {
+      .text-column {
+        width: calc(100% - 2rem);
+      }
+    }
+
     a:link,
     a:visited {
-      color: rgb(159, 24, 24);
+      color: #1e2419;
     }
 
     .join-button {
       display: inline-block;
-      padding: 0.6em 1em;
-      background-color: #313131;
+      padding: 0.9em 1.3em;
+      background-color: #79916e;
+      border-radius: 0.5em;
     }
   </style>
 </head>
 <body>
-  <h1 id="page-title"></h1>
-  <p>Network of Conservative Anabaptist Missions is currently an informal network. Meetings are arranged by a rotating committee in connection with the REACH Conference.</p>
-  <p>NCAM 2027 will meet at The First Presbyterian Church of Pittsburgh on March 10, 2027</p>
-  <p style="text-align: center;"><a class="join-button" href="https://forms.gle/vMchwZnaRUJmfRK19">Join us!</a></p>
+  <header class="hero">
+    <div class="text-column">
+      <h1>Faithful in Vision</h1>
+      <h1>United in Accountability</h1>
+    </div>
+  </header>
+  <main class="text-column">
+    <h1 id="page-title"></h1>
+    <p>Network of Conservative Anabaptist Missions is currently an informal network. Meetings are arranged by a rotating committee in connection with the REACH Conference.</p>
+    <p>NCAM 2027 will meet at The First Presbyterian Church of Pittsburgh on March 10, 2027</p>
+    <h1 style="text-align: center;"><a class="join-button" href="https://forms.gle/vMchwZnaRUJmfRK19">Join us!</a></h1>
+  </main>
   <script>
     document.getElementById("page-title").textContent = document.title;
   </script>
